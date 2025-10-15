@@ -1,0 +1,8 @@
+{
+    "mcpServers":{
+        "calculator":{
+            "command": "C:\\Users\\kabhi\\mcp\\venv\\Scripts\\python.exe",
+            "args": ["C:\\Users\\kabhi\\mcp\\calculator.py"]
+        }
+    }
+}
